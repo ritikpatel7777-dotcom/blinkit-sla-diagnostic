@@ -46,8 +46,8 @@ Need Statement: Regional Operations Director needs to review sub-10-minute SLA c
 
 4. KPI Definition: Sub-10-Minute Compliance
 
-- **Starting point:** 79.01
-- **Boundary note:** Using the fixed `<= 10` rule on delivered orders gives an overall compliance of **79.01**, whereas `< 10` gives **57.75**. Writing down and fixing the `<= 10` boundary rule upfront prevents ambiguity and ensures all downstream SQL, spreadsheet, and dashboard numbers match.
+- **Starting point:** 79.01%
+- **Boundary note:** Using the fixed `<= 10` rule on delivered orders gives an overall compliance of **79.01%**, whereas `< 10` gives **57.75**. Writing down and fixing the `<= 10` boundary rule upfront prevents ambiguity and ensures all downstream SQL, spreadsheet, and dashboard numbers match.
 - Name: Sub-10-Minute Compliance
 - Definition: Percentage of delivered orders completed in 10 minutes or less (delivery_minutes <= 10).
 - Question answered: What share of completed (delivered) orders arrive within the 10-minute SLA overall and within each segment?
