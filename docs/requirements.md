@@ -9,7 +9,7 @@ Regional Operations Director | Cares a lot   | Can change, approve or block it |
 Dark-Store Cluster Managers | Cares a lot   | Can change, approve or block it | Manage Closely | Share cluster- and hour-band-level performance gaps to plan store staffing and order-prep execution.
 Rider-Fleet Operations Lead  | Cares a lot   | Can change, approve or block it | Manage Closely | Target rider capacity to problem clusters and peak hours instead of adding riders uniformly across all stores.
 Finance / Cost Controlling Lead| Cares less   | Can change, approve or block it | Keep Satisfied | Review budget and cost impacts of targeted staffing/rider changes or promotion holds.
-Data & Analytics Lead        | Cares a lot   | Cannot change the work          | Keep Informed  | Verify blinkit_sla.db rules (delivery_minutes <= 10 vs < 10 and delivered-only orders) and maintain consistent official metric definitions.
+Data & Analytics Lead        | Cares a lot   | Cannot approve directly          | Keep Informed  | Verify blinkit_sla.db rules (delivery_minutes <= 10 vs < 10 and delivered-only orders) and maintain consistent official metric definitions.
 Category Merchandising Lead  | Cares a lot   | Cannot change the work          | Keep Informed  | Review category-level compliance differences and coordinate promotion timing in slower-performing segments.
 
 
@@ -46,7 +46,7 @@ Need Statement: Regional Operations Director needs to review sub-10-minute SLA c
 
 4. KPI Definition: Sub-10-Minute Compliance
 
-- **Starting point:** 79.01%
+- **Starting point:** 79.01% (overall compliance from Part B Task 3 under delivery_minutes <= 10).
 - **Boundary note:** Using the fixed `<= 10` rule on delivered orders gives an overall compliance of **79.01%**, whereas `< 10` gives **57.75**. Writing down and fixing the `<= 10` boundary rule upfront prevents ambiguity and ensures all downstream SQL, spreadsheet, and dashboard numbers match.
 - Name: Sub-10-Minute Compliance
 - Definition: Percentage of delivered orders completed in 10 minutes or less (delivery_minutes <= 10).
@@ -57,11 +57,9 @@ Need Statement: Regional Operations Director needs to review sub-10-minute SLA c
 - Cut by: city, cluster, hour_band (Morning, Lunch, Afternoon, Evening), category, and order_date.
 - Target: 80% (80.0%).
 - Deadline: End of the next quarter.
-- Starting point: 79.01% (overall compliance from Part B Task 3 under delivery_minutes <= 10).
 - Owner: Regional Operations Director.
 - Source: orders table in blinkit_sla.db (joined with dark_stores and hour_bands).
 
-Boundary Note: Under the fixed rule delivery_minutes <= 10 on delivered orders, an order taking exactly 10 minutes counts as on time, giving an overall compliance of 79.01% in Part B Task 3. If evaluated strictly as delivery_minutes < 10, overall compliance drops to 57.75%—a 21.26 percentage-point difference—so writing down the <= 10 rule explicitly prevents silent metric changes.
 
 
 5. Decision Log & Out of Scope
