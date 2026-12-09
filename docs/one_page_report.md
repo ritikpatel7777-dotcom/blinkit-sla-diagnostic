@@ -10,7 +10,7 @@
 
 **What we found:**
 - Overall compliance is 79.01% (below the 80% target) and slipped by 4.83 percentage points from 80.97% (first 7 days) to 76.14% (last 7 days); cause unknown from this dataset alone.
-- Only 3 of 24 cluster-band cells fall below 60%—`Whitefield - Lunch` (42.63%, 95% CI around mean ~11.95 min, `n = 251`), `Andheri - Evening` (48.49%, `n = 332`), and `Koramangala - Evening` (59.54%)—while 8 cells fall below 80%; cause unknown.
+- Only 3 of 24 cluster-band cells fall below 60%—`Whitefield - Lunch` (42.63%, 95% CI around mean ~11.07 min, `n = 251`), `Andheri - Evening` (48.49%, `n = 332`), and `Koramangala - Evening` (59.54%)—while 8 cells fall below 80%; cause unknown.
 - `Fruits & Vegetables` is at 62.4% compliance compared with 81.63% to 84.74% across the other four categories; cause unknown.
 
 **Evidence:**
@@ -19,7 +19,7 @@
 **Recommendation:**
 - **Cap** or pause new-customer promotions in `Whitefield - Lunch` (42.63%), `Andheri - Evening` (48.49%), and `Koramangala - Evening` (59.54%) until compliance recovers toward the 80% benchmark.
 - **Move** flex rider and picking shifts toward `Whitefield - Lunch`, `Andheri - Evening`, and `Koramangala - Evening` instead of uniform city-wide rider additions.
-- **Review** `Fruits & Vegetables` (62.4%) prep, picking, and dispatch workflows against higher-compliance categories (81.63%–84.74%) to identify bottlenecks.
+- **Audit** `Fruits & Vegetables` (62.4%) prep, picking, and dispatch workflows against higher-compliance categories (81.63%–84.74%) to identify bottlenecks.
 
 **Next steps:**
 - Approve targeted shift and promotion holds for `Whitefield - Lunch`, `Andheri - Evening`, and `Koramangala - Evening` — Owner: Regional Operations Director; Due: next weekly operations review.
