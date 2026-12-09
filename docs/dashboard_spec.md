@@ -50,10 +50,10 @@
 - **Annotations:** None required beyond highlight colour and mark labels
 - **Values displayed (all five categories):**
   - `Fruits & Vegetables`: `62.4`
-  - `81.63`
-  - `83.56`
-  - `84.57`
-  - `84.74`
+  - 'Household`:'81.63`
+  - 'Snacks & Beverages`:83.56`
+  - 'Personal Care`:'84.57`
+  - 'Dairy & Bread':`84.74`
 
 ### W5 Big Numbers
 - **Data source:** `kpi_summary.csv`
